@@ -2,7 +2,7 @@
 
 [English](README.md) · [사례 연구](PORTFOLIO.ko.md)
 
-**이준형**(제1저자), 김경원(교신저자). 『마케팅연구』(한국마케팅학회), 2026년 11월 게재 예정.
+**이준형**(제1저자), 김경원(교신저자). 『마케팅연구』(한국마케팅학회), 2026년 11월, 41권 4호, 129-159쪽. [DOI](https://doi.org/10.15830/kjm.2026.41.4.129).
 
 같은 데이터와 변수를 다룬 국제학술대회 논문 「Context-Aware Conversion Intelligence: A Data-Centric and Resource-Efficient Framework for Ultra-Sparse Multichannel E-Commerce Interactions」(김경원, 이준형)이 Ubi-Media 2027(제15회 International Conference on Ubi-Media Computing, 2027년 1월 일본 오키나와) 발표 논문으로 채택되었습니다.
 

@@ -2,7 +2,7 @@
 
 [한국어](README.ko.md) · [Case study](PORTFOLIO.md)
 
-**Junhyung Lee** (first author), Kyungwon Kim (corresponding). *마케팅연구* (Korean Marketing Association), forthcoming November 2026.
+**Junhyung Lee** (first author), Kyungwon Kim (corresponding). *마케팅연구* (Korean Marketing Association), Vol. 41, No. 4, November 2026, pp. 129-159. [DOI](https://doi.org/10.15830/kjm.2026.41.4.129).
 
 Companion conference paper on the same data and features: *Context-Aware Conversion Intelligence: A Data-Centric and Resource-Efficient Framework for Ultra-Sparse Multichannel E-Commerce Interactions* (Kyungwon Kim, Junhyung Lee), accepted for presentation at Ubi-Media 2027 (15th International Conference on Ubi-Media Computing, Okinawa, January 2027).
 
